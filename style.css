@@ -165,3 +165,35 @@ footer {
         width: 100%;
     }
 }
+
+
+
+/* Improved Course Section */
+
+#courses {
+    background: #eaf0f7;
+}
+
+.cards {
+    align-items: stretch;
+}
+
+.card {
+    border: 1px solid #dce5ef;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: #172b4d;
+    color: white;
+    transform: translateY(-10px);
+}
+
+.card:hover h3 {
+    color: #64d8cb;
+}
+
+.card p {
+    font-size: 15px;
+}
+
